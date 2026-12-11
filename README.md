@@ -11,8 +11,8 @@ A Telegram bot that compresses, resizes and converts images, videos and sounds
 Python, aiogram 3, Pillow, python-dotenv, pytest
 
 ## Setup
-1. Clone: git clone https://github.com/YOUR_USERNAME/telegram-image-bot.git
-2. Enter the folder: cd telegram-image-bot
+1. Clone: git clone https://github.com/YOUR_USERNAME/telegram-image-bot.git(https://github.com/scorpion-emir/telegram-optimize-bot.git)
+2. Enter the folder: cd telegram-optimize-bot
 3. Create a virtual environment: python -m venv .venv
 4. Activate it: .venv\Scripts\activate (Windows) or source .venv/bin/activate (Linux/macOS)
 5. Install: pip install -r requirements.txt
